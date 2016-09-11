@@ -1,4 +1,5 @@
 Welcome to the OpenFUCK Wiki.
+Contact email : openfrobot@gmail.com
 
 Demo Video : https://youtu.be/cbu32DuFrmk
 
