@@ -1,10 +1,10 @@
 Welcome to the OpenFUCK Wiki.
 
+Demo Video : https://youtu.be/cbu32DuFrmk
+
 MIT LICENSE : https://github.com/openfuck/documents/blob/master/LICENSE
 
 README : https://github.com/openfuck/code/blob/master/README.TXT 
-
-Demo Video : https://youtu.be/cbu32DuFrmk
 
 Parts List : https://github.com/openfuck/documents
 
