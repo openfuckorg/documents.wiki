@@ -6,11 +6,13 @@ MIT LICENSE : https://github.com/openfuck/documents/blob/master/LICENSE
 
 README : https://github.com/openfuck/code/blob/master/README.TXT 
 
+COOL FEATURES : https://github.com/openfuck/documents/wiki/Cool-Features
+
 Parts List : https://github.com/openfuck/documents
 
-General Code Repo : https://github.com/openfuck/code
+Main Code Repo : https://github.com/openfuck/code
 
-Google Hangouts Plugin : https://github.com/openfuck/hangouts_app
+(Experimental!!) Google Hangouts Plugin Repo : https://github.com/openfuck/hangouts_app
 
 Handheld Controller Box : https://github.com/openfuck/handheld_control
 
