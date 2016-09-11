@@ -1,6 +1,6 @@
 Welcome to the OpenFUCK Wiki.
 
-OPEN SOURCE MIT LICENSE : https://github.com/openfuck/documents/blob/master/LICENSE
+MIT LICENSE : https://github.com/openfuck/documents/blob/master/LICENSE
 
 README : https://github.com/openfuck/code/blob/master/README.TXT 
 
